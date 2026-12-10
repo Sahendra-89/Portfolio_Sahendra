@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg-stt" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="60%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="accent-stt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-stt)"/>
+  <circle cx="640" cy="120" r="145" fill="#06B6D4" fill-opacity="0.16"/>
+  <circle cx="140" cy="360" r="130" fill="#7C3AED" fill-opacity="0.16"/>
+
+  <!-- Left Hero Copy -->
+  <rect x="44" y="88" width="150" height="24" rx="12" fill="#06B6D4" fill-opacity="0.15" stroke="#06B6D4" stroke-opacity="0.5"/>
+  <text x="60" y="104" fill="#22D3EE" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">MULTILINGUAL AI</text>
+  <text x="44" y="154" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="800">Speech-to-Text</text>
+  <text x="44" y="192" fill="#22D3EE" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="800">AI Transcription</text>
+  <text x="44" y="228" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="13">Real-time voice recognition &amp; instant</text>
+  <text x="44" y="246" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="13">multilingual transcription.</text>
+  <rect x="44" y="276" width="150" height="38" rx="10" fill="url(#accent-stt)"/>
+  <text x="68" y="299" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600">Start Recording</text>
+
+  <!-- Right AI UI Window -->
+  <rect x="352" y="72" width="404" height="306" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+  <rect x="376" y="96" width="140" height="14" rx="7" fill="#38BDF8"/>
+  <rect x="668" y="92" width="64" height="24" rx="12" fill="#10B981" fill-opacity="0.2" stroke="#10B981" stroke-opacity="0.5"/>
+  <text x="683" y="108" fill="#34D399" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">LIVE</text>
+
+  <!-- Audio Waveform Panel -->
+  <rect x="376" y="130" width="356" height="98" rx="14" fill="#111827" stroke="#1F2937"/>
+  <rect x="404" y="170" width="8" height="22" rx="4" fill="#38BDF8"/>
+  <rect x="422" y="156" width="8" height="50" rx="4" fill="#2563EB"/>
+  <rect x="440" y="144" width="8" height="72" rx="4" fill="#7C3AED"/>
+  <rect x="458" y="162" width="8" height="38" rx="4" fill="#06B6D4"/>
+  <rect x="476" y="148" width="8" height="64" rx="4" fill="#2563EB"/>
+  <rect x="494" y="166" width="8" height="30" rx="4" fill="#38BDF8"/>
+  <rect x="512" y="142" width="8" height="76" rx="4" fill="#7C3AED"/>
+  <rect x="530" y="158" width="8" height="44" rx="4" fill="#06B6D4"/>
+  <rect x="548" y="168" width="8" height="24" rx="4" fill="#38BDF8"/>
+  <circle cx="678" cy="179" r="26" fill="url(#accent-stt)"/>
+  <rect x="673" y="167" width="10" height="16" rx="5" fill="#FFFFFF"/>
+
+  <!-- Live Transcript Panel -->
+  <rect x="376" y="246" width="356" height="108" rx="14" fill="#111827" stroke="#1F2937"/>
+  <rect x="396" y="268" width="240" height="10" rx="5" fill="#E2E8F0"/>
+  <rect x="396" y="290" width="300" height="10" rx="5" fill="#64748B"/>
+  <rect x="396" y="312" width="210" height="10" rx="5" fill="#475569"/>
+</svg>
